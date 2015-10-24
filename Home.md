@@ -1,0 +1,1 @@
+It Doesnt work for Mac OSX 10.7.5 D:
